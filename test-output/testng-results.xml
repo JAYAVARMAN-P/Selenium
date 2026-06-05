@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-28T22:19:09 IST" name="Default Suite" finished-at="2026-05-28T22:19:23 IST" duration-ms="14524">
+    <groups>
+    </groups>
+    <test started-at="2026-05-28T22:19:09 IST" name="SeleniumPractice" finished-at="2026-05-28T22:19:23 IST" duration-ms="14524">
+      <class name="RevisionSecondTIme24.ParallelTesting">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:RevisionSecondTIme24.ParallelTesting@14cd1699]" started-at="2026-05-28T22:19:09 IST" name="setUp" finished-at="2026-05-28T22:19:17 IST" duration-ms="7729" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLogo()[pri:1, instance:RevisionSecondTIme24.ParallelTesting@14cd1699]" started-at="2026-05-28T22:19:17 IST" name="testLogo" finished-at="2026-05-28T22:19:19 IST" duration-ms="2216" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLogo -->
+        <test-method signature="testTitle()[pri:2, instance:RevisionSecondTIme24.ParallelTesting@14cd1699]" started-at="2026-05-28T22:19:19 IST" name="testTitle" finished-at="2026-05-28T22:19:19 IST" duration-ms="20" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTitle -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:RevisionSecondTIme24.ParallelTesting@14cd1699]" started-at="2026-05-28T22:19:19 IST" name="closeBrowser" finished-at="2026-05-28T22:19:23 IST" duration-ms="4517" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- RevisionSecondTIme24.ParallelTesting -->
+    </test> <!-- SeleniumPractice -->
+  </suite> <!-- Default Suite -->
+</testng-results>
