@@ -20,6 +20,6 @@ public class Day1OfOdcExample2 {
         driver.navigate().back();
         System.out.println(driver.getTitle());
         System.out.println(driver.getCurrentUrl());
-
+        //long back opening selenium
     }
 }
